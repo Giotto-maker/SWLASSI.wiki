@@ -1,0 +1,20 @@
+Descrizione suddivisione attività tra componenti del gruppo di lavoro: 
+
+
+La struttura stessa dell’applicazione realizzata ha suggerito la seguente suddivisione del carico di lavoro complessivo: 
+
+Valentina Ferrazzi si è occupata della gestione degli utenti. Si è quindi dedicata a realizzare il meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica di password. Il lavoro è stato eseguito tramite l’utilizzo delle gemme devise ed omniauth.
+
+Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti: 
+&nbsp;&nbsp;&nbsp;&nbsp;    **sicurezza** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > controllo di accesso ai dati dell'applicazione tramite la divisione ed organizzazione degli utenti in ruoli (base, artlover , admin)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > sicurezza stratificata (livello di applicazione e presentazione) nell'accesso delle risorse del sito da parte degli utenti 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > sicurezza delle sessioni utente
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > sicurezza dell'applicazione tramite l'uso di gemme Rails (devise/canard) e/o implementazione autonoma dove necessario (esempio: utente bloccato)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > interazione tra utenti tramite l'uso di email per segnalare problematiche (contact us section)
+
+&nbsp;&nbsp;&nbsp;&nbsp; **elaborazione e renderizzazione di pagine web dinamiche sulla base delle informazioni dell'utente:**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > itinerario di visita con mappa interattiva e interazione con API esterna (openWeather)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > interazione tra frontend e backend tramite tecnologia AJAX
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > gestione del caricamento dinamico delle informazioni (esempio : opere suggerite)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > operazioni CRUD sulle risorse esposte dall'applicazione (opere d'arte e recensioni)
