@@ -10,6 +10,7 @@ Valentina Ferrazzi si è occupata dell'implementazione e della gestione dei segu
  gestione degli utenti. Si è quindi dedicato a realizzare il meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica password. Il lavoro è stato eseguito grazie l’utilizzo delle gemme devise ed omniauth. Lo stesso componente si è occupato di realizzare i Mockups e sulla base di questi si è dedicato a curare il front-end dell'applicazione. Ha poi posto la sua attenzione nella realizzazione di parte dei test realizzati con Cucumber e Capybara. Infine si è dedicato alla stesura della documentazione. 
 
 
+
 Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti: 
 &nbsp;&nbsp;&nbsp;&nbsp;    **sicurezza** 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > controllo di accesso ai dati dell'applicazione tramite la divisione ed organizzazione degli utenti in ruoli (base, artlover , admin)  
