@@ -21,6 +21,7 @@ Name	Surname	Category	Username	Email	Password	Admin
 						
 
 Per quanto riguarda la risorsa Artwork, questa è cosi strutturata: 
+
 Voto	Valutazioni	Periodo	Nome	Indirizzo	F1	F2	F3	F4	F5	Autore	Dimensioni	Categoria	Lati	Long
 														
 
