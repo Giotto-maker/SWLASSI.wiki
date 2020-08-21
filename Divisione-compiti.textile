@@ -2,8 +2,12 @@ Descrizione suddivisione attività tra componenti del gruppo di lavoro:
 
 
 La struttura stessa dell’applicazione realizzata ha suggerito la seguente suddivisione del carico di lavoro complessivo: 
+I tre componenti Luca Andolfi, Valentina Ferrazzi, Davidde Francesca hanno partecipato alla pianificazione e alla stesura delle UserStories. 
 
-Valentina Ferrazzi si è occupata della gestione degli utenti. Si è quindi dedicata a realizzare il meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica di password. Il lavoro è stato eseguito tramite l’utilizzo delle gemme devise ed omniauth.
+Valentina Ferrazzi si è occupata dell'implementazione e della gestione dei seguenti aspetti:
+
+gestione degli utenti. Si è quindi dedicato a realizzare il meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica password. Il lavoro è stato eseguito grazie l’utilizzo delle gemme devise ed omniauth. Lo stesso componente si è occupato di realizzare i Mockups e sulla base di questi si è dedicato a curare il front-end dell'applicazione. Ha poi posto la sua attenzione nella realizzazione di parte dei test realizzati con Cucumber e Capybara. Infine si è dedicato alla stesura della documentazione. 
+
 
 Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti: 
 &nbsp;&nbsp;&nbsp;&nbsp;    **sicurezza** 
