@@ -2,14 +2,19 @@ Descrizione suddivisione attività tra componenti del gruppo di lavoro:
 
 
 La struttura stessa dell’applicazione realizzata ha suggerito la seguente suddivisione del carico di lavoro complessivo: 
-I tre componenti Luca Andolfi, Valentina Ferrazzi, Davidde Francesca hanno partecipato alla pianificazione e alla stesura delle UserStories. 
+I tre componenti Luca Andolfi, Valentina Ferrazzi, Davidde Francesca hanno partecipato alla pianificazione e alla stesura delle UserStories e del documento di presentazione del progetto. Sono state quindi stabili in accordo le linee guida da seguire e le funzionalità da implementare.  
 
 Valentina Ferrazzi si è occupata dell'implementazione e della gestione dei seguenti aspetti:
+&nbsp;&nbsp;&nbsp;&nbsp; **gestione risorsa utenti**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica password. Il lavoro è stato eseguito grazie l’utilizzo delle gemme devise ed omniauth.
 
- -> da finire
- gestione degli utenti. Si è quindi dedicato a realizzare il meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica password. Il lavoro è stato eseguito grazie l’utilizzo delle gemme devise ed omniauth. Lo stesso componente si è occupato di realizzare i Mockups e sulla base di questi si è dedicato a curare il front-end dell'applicazione. Ha poi posto la sua attenzione nella realizzazione di parte dei test realizzati con Cucumber e Capybara. Infine si è dedicato alla stesura della documentazione. 
+&nbsp;&nbsp;&nbsp;&nbsp; **testing**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > implementazione di alcuni test presenti (utilizzo di Cucumber e Capybara)
 
-
+&nbsp;&nbsp;&nbsp;&nbsp; **altri compiti svolti**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > realizzazione Mockups
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > cura front-end dell'applicazione
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > stesura documentazione
 
 Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti: 
 &nbsp;&nbsp;&nbsp;&nbsp;    **sicurezza** 
