@@ -16,6 +16,11 @@ Questa è caratterizzata dai campi:
 | Valutation | Comment | User_id | Artwork_id |
 
 A queste tre risorse si aggiungono le tabelle Itineraries, Lover_creations e Admin_creations. 
-La prima tabella è stata implementata per poter tener traccia delle opere che un'utente visita. Tra i suoi campi sono infatti presenti le sette opere d'arte suggerite dall'App e l'id dell'utente al quale viene fornito il suggerimento.
+La prima tabella è stata implementata per poter tener traccia delle opere che un utente visita. Tra i suoi campi sono infatti presenti le sette opere d'arte suggerite dall'App e l'id dell'utente al quale viene fornito il suggerimento.
 La tabelle Lover_creations e Admin_creations permette invece di tener memoria delle opere rispettivamente aggiunte di volta in volta da un artlover e da un admin. Tra i campi sono infatti presenti l'id dell'opera aggiunta e l'id dell'utente che si è occupato dell'inserimento dell'Artwork. 
+
+
+Modello ER: https://drive.google.com/drive/u/1/folders/1vhs43trWah1FtvotbcyJbWgc1MRAy7Pi
+
+
 		
