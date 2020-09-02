@@ -9,7 +9,7 @@ Valentina Ferrazzi si è occupata dell'implementazione e della gestione dei segu
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > meccanismo di registrazione, autenticazione (login, login con Facebook, login con Google), modifica profilo e modifica password. Il lavoro è stato eseguito grazie l’utilizzo delle gemme devise ed omniauth.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **testing**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > implementazione di alcuni test presenti (utilizzo di Cucumber e Capybara)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > implementazione di alcuni test presenti grazie all'utilizzo di Cucumber e Capybara
 
 &nbsp;&nbsp;&nbsp;&nbsp; **altri compiti svolti**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    > realizzazione Mockups
