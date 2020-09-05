@@ -1,4 +1,4 @@
-# smARTwanderig – DOCUMENTAZIONE
+# smARTwandering – DOCUMENTAZIONE
 
 ## Link a repository GitHub:
 	https://github.com/Giotto-maker/SWLASSI
