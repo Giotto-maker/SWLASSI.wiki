@@ -2,7 +2,7 @@ Descrizione suddivisione attività tra componenti del gruppo di lavoro:
 
 
 La struttura stessa dell’applicazione realizzata ha suggerito la seguente suddivisione del carico di lavoro complessivo: 
-I tre componenti Luca Andolfi, Valentina Ferrazzi, Davidde Francesca hanno partecipato alla pianificazione e alla stesura delle UserStories e del documento di presentazione del progetto. Sono state quindi stabili in accordo le linee guida da seguire e le funzionalità da implementare.  
+I tre componenti Luca Andolfi, Francesca Davidde, Valentina Ferrazzi hanno partecipato alla pianificazione e alla stesura delle UserStories e del documento di presentazione del progetto. Sono state quindi stabili in accordo le linee guida da seguire e le funzionalità da implementare.  
 
 Valentina Ferrazzi si è occupata dell'implementazione e della gestione dei seguenti aspetti:
 &nbsp;&nbsp;&nbsp;&nbsp; **gestione risorsa utenti**
@@ -29,3 +29,13 @@ Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > interazione tra frontend e backend tramite tecnologia AJAX
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > gestione del caricamento dinamico delle informazioni (esempio : opere suggerite)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > operazioni CRUD sulle risorse esposte dall'applicazione (opere d'arte e recensioni)
+
+Francesca Davidde si è occupata dell'implementazione e gestione dei seguenti aspetti: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Gestione del database delle opere grazie all’utilizzo dell’operazione di aggiunta di nuove opere d’arte nel db e di rails console
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Operazioni di: modifica (e aggiornamento) informazioni delle opere d’arte, eliminazione opere d’arte dal database, ricerca opere d’arte nel database
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Aggiunta di informazioni testuali per tutte le opere presenti nel database
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Implementazione tests
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Realizzazione frontend dell’applicazione
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Documentazione (modello ER)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Realizzazione Mockups
