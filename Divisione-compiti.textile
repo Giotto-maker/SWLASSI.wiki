@@ -36,7 +36,7 @@ Francesca Davidde si è occupata dell'implementazione e gestione dei seguenti as
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Operazioni CRUD di: modifica (e aggiornamento) informazioni delle opere d’arte, eliminazione opere d’arte dal database, ricerca opere d’arte nel database (in collaborazione con Luca)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Aggiunta di informazioni testuali per tutte le opere presenti nel database
 &nbsp;&nbsp;&nbsp;&nbsp; **testing**
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Implementazione tests
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Implementazione di alcuni dei tests
 &nbsp;&nbsp;&nbsp;&nbsp; **frontend**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Realizzazione frontend dell’applicazione
 &nbsp;&nbsp;&nbsp;&nbsp; **altri compiti svolti**
