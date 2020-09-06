@@ -32,10 +32,14 @@ Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti
 
 Francesca Davidde si è occupata dell'implementazione e gestione dei seguenti aspetti: 
 
+&nbsp;&nbsp;&nbsp;&nbsp; **gestione risorsa opere**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Gestione del database delle opere grazie all’utilizzo dell’operazione di aggiunta di nuove opere d’arte nel db e di rails console
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Operazioni CRUD di: modifica (e aggiornamento) informazioni delle opere d’arte, eliminazione opere d’arte dal database, ricerca opere d’arte nel database (in collaborazione con Luca)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Aggiunta di informazioni testuali per tutte le opere presenti nel database
+&nbsp;&nbsp;&nbsp;&nbsp; **testing**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Implementazione tests
+&nbsp;&nbsp;&nbsp;&nbsp; **frontend**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Realizzazione frontend dell’applicazione
+&nbsp;&nbsp;&nbsp;&nbsp; **altri compiti svolti**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Documentazione (modello ER)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Realizzazione Mockups
