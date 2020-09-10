@@ -30,6 +30,13 @@ Luca Andolfi si è occupato dell'implementazione e gestione dei seguenti aspetti
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > gestione del caricamento dinamico delle informazioni (esempio : opere suggerite)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > operazioni CRUD sulle risorse esposte dall'applicazione (opere d'arte e recensioni)
 
+&nbsp;&nbsp;&nbsp;&nbsp;  **altro**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > gestione di pagine web statiche
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > gestione degli errori e dei codici di risposta lato server
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > configurazione web drivers per l’esecuzione automatica di test tramite un bot
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > refactoring del codice e manutenzione
+
+
 Francesca Davidde si è occupata dell'implementazione e gestione dei seguenti aspetti: 
 &nbsp;&nbsp;&nbsp;&nbsp; **gestione risorsa opere**
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > Gestione del database delle opere grazie all’utilizzo dell’operazione di aggiunta di nuove opere d’arte nel db e di rails console
